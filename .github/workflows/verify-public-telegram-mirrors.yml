@@ -1,0 +1,40 @@
+name: Verify public Telegram media mirrors
+on:
+  push:
+    branches:
+      - verify/telegram-public-mirrors
+    paths:
+      - .github/workflows/verify-public-telegram-mirrors.yml
+permissions: {}
+jobs:
+  readback:
+    runs-on: ubuntu-latest
+    timeout-minutes: 3
+    steps:
+      - name: Verify HTTPS, MIME and SHA-256 for each reviewed JPEG
+        shell: bash
+        run: |
+          set -euo pipefail
+          failed=0
+          for digest in \
+            405d64c3e6a5c6213975256e975b13955379ddfe420cd81cf239cafc9979e612 \
+            4ba3afa704278c779423af39e54a3ba92ef3ebce46307f06bdfc6d4d1e1f3945 \
+            4eab3c27e98cea7cbd87620159e320071a15277bd218845ce140e3a759d855cc \
+            6969de4a04495fab4a117bdadb4233a2462f8ba80a20c36a2b18de6dfd2710e1 \
+            6cb6ece1ce3067aefb467b8459faeef30804dde0294a9d5a571cde53db6ebbee \
+            b72826cc03be741b7c363b9f0da3543cf35e59b5343af811ba11f32b13794bed
+          do
+            url="https://news.eximutc.com/assets/editorial/reviewed/$digest.jpg"
+            response="$(curl --silent --show-error --proto '=https' --max-time 15 \
+              --output "$RUNNER_TEMP/$digest.jpg" --write-out '%{http_code} %{content_type}' "$url")" || {
+              echo "$digest transport_failure"
+              failed=1
+              continue
+            }
+            echo "$digest $response"
+            if [[ "${response%% *}" != 200 || "${response#* }" != image/jpeg* ]] || \
+               ! printf '%s  %s\n' "$digest" "$RUNNER_TEMP/$digest.jpg" | sha256sum --check; then
+              failed=1
+            fi
+          done
+          exit "$failed"
