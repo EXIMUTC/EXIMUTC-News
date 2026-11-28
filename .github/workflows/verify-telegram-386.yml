@@ -1,0 +1,82 @@
+name: Verify Telegram 386 media against the archived source
+on:
+  push:
+    branches: [verify/telegram-public-mirrors]
+    paths: [.github/workflows/verify-telegram-386.yml]
+permissions: {}
+jobs:
+  compare:
+    runs-on: ubuntu-latest
+    timeout-minutes: 3
+    steps:
+      - name: Compare the public channel image and the reviewed original
+        run: |
+          python3 -m pip --quiet install 'Pillow==12.2.0'
+          python3 - <<'PY'
+          from hashlib import sha256
+          from html.parser import HTMLParser
+          from io import BytesIO
+          from math import sqrt
+          import re
+          from urllib.parse import urlsplit
+          from urllib.request import Request, urlopen
+
+          from PIL import Image, ImageOps
+
+          expected_url = 'https://ids.si.edu/ids/deliveryService?id=ark:/65665/m310614da6da854ce7a824823b6e221023&max=1600'
+          expected_digest = 'aafc04d9ccbef0c55828529d0a659e442e2ed3d0d94668015e4444c2ea124dfc'
+
+          def read(url, hosts, mime_prefix):
+              def allowed(address):
+                  endpoint = urlsplit(address)
+                  return endpoint.scheme == 'https' and bool(endpoint.hostname) and any(
+                      endpoint.hostname == host or endpoint.hostname.endswith('.' + host)
+                      for host in hosts
+                  )
+              if not allowed(url):
+                  raise ValueError('Unexpected media host')
+              request = Request(url, headers={'User-Agent': 'EXIMUTC public editorial verification'})
+              with urlopen(request, timeout=20) as response:
+                  if response.status != 200 or not allowed(response.url):
+                      raise ValueError('Could not establish the canonical HTTPS response')
+                  if not response.headers.get_content_type().startswith(mime_prefix):
+                      raise ValueError('Unexpected response content type')
+                  data = response.read(8_000_001)
+              if len(data) > 8_000_000:
+                  raise ValueError('Response exceeds the verification size limit')
+              return data
+
+          class Embed(HTMLParser):
+              def __init__(self):
+                  super().__init__()
+                  self.posts = set()
+                  self.photos = set()
+
+              def handle_starttag(self, tag, attrs):
+                  fields = dict(attrs)
+                  if fields.get('data-post'):
+                      self.posts.add(fields['data-post'].lower())
+                  if 'tgme_widget_message_photo_wrap' in fields.get('class', '').split():
+                      media = re.search(r"url\(['\"]?([^'\"\)]+)", fields.get('style', ''))
+                      if media:
+                          self.photos.add(media.group(1))
+
+          parser = Embed()
+          parser.feed(read('https://t.me/eximutc/386?embed=1', ('t.me',), 'text/html').decode())
+          if parser.posts != {'eximutc/386'} or len(parser.photos) != 1:
+              raise SystemExit('Unable to uniquely identify the public post and photo')
+          original = read(expected_url, ('ids.si.edu',), 'image/')
+          if sha256(original).hexdigest() != expected_digest:
+              raise SystemExit('Reviewed original SHA-256 mismatch')
+          observed = read(parser.photos.pop(), ('t.me', 'telegram.org', 'telesco.pe', 'telegram-cdn.org'), 'image/')
+          a = ImageOps.exif_transpose(Image.open(BytesIO(original))).convert('RGB')
+          b = ImageOps.exif_transpose(Image.open(BytesIO(observed))).convert('RGB')
+          ratio_difference = abs((a.width / a.height) / (b.width / b.height) - 1)
+          a_small = a.resize((32, 32), Image.Resampling.LANCZOS).tobytes()
+          b_small = b.resize((32, 32), Image.Resampling.LANCZOS).tobytes()
+          rms = sqrt(sum((x - y) ** 2 for x, y in zip(a_small, b_small)) / len(a_small))
+          print(f'Exact public post: eximutc/386 | original SHA-256 verified | observed SHA-256 {sha256(observed).hexdigest()}')
+          print(f'Image dimensions: {a.size} -> {b.size} | relative aspect difference {ratio_difference:.5f} | RGB RMS {rms:.3f}/255')
+          if ratio_difference > 0.015 or rms > 9:
+              raise SystemExit('The public photograph did not meet the comparison threshold')
+          PY
