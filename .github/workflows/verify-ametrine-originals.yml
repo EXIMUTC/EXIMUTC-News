@@ -1,0 +1,22 @@
+name: Verify the hosted Ametrine source photographs
+on:
+  push:
+    branches: [verify/telegram-public-mirrors]
+    paths: [.github/workflows/verify-ametrine-originals.yml]
+permissions: {}
+jobs:
+  readback:
+    runs-on: ubuntu-latest
+    timeout-minutes: 3
+    steps:
+      - name: Verify public HTTPS, JPEG MIME and exact SHA-256
+        run: |
+          for digest in 4f0492598f9c88cf88e9102bd81524ea283dbd26159c8055f95f1bde1bc0f6ee 5bef3da15765d4908efcd77f6fbe7c92e78d46f2cc358b469e963908e5c743d3; do
+            file="$RUNNER_TEMP/$digest.jpg"
+            endpoint="https://news.eximutc.com/assets/editorial/reviewed/$digest.jpg"
+            result="$(curl --silent --show-error --max-time 20 --proto '=https' \
+              --output "$file" --write-out '%{http_code} %{content_type}' "$endpoint")"
+            echo "$digest $result"
+            [[ "${result%% *}" = 200 && "${result#* }" = image/jpeg* ]]
+            printf '%s  %s\n' "$digest" "$file" | sha256sum --check
+          done
