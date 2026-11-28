@@ -1,0 +1,50 @@
+name: Verify the Smithsonian Sapphire accession
+on:
+  push:
+    branches: [verify/telegram-public-mirrors]
+    paths: [.github/workflows/verify-sapphire-accession.yml]
+permissions: {}
+jobs:
+  verify:
+    # Standard GitHub-hosted Linux runner, free on this public repository.
+    runs-on: ubuntu-latest
+    timeout-minutes: 4
+    steps:
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - run: python -m pip install requests
+      - name: Read public specimen record and reviewed evidence
+        run: |
+          python - <<'PY'
+          import datetime
+          import hashlib
+          import json
+          import re
+          import requests
+
+          sources = [
+              ('https://www.si.edu/object/corundum%3Anmnhmineralsciences_11623028', 'Malawi, Africa'),
+              ('https://naturalhistory.si.edu/object/nmnhmineralsciences_11623028', 'NMNH G11482-00'),
+          ]
+          for url, excerpt in sources:
+              for _ in range(2):
+                  try:
+                      response = requests.get(url, headers={'User-Agent':'EXIMUTC organic news publisher'}, timeout=12)
+                      response.raise_for_status()
+                      if len(response.content) > 7_000_000:
+                          raise ValueError('article exceeds readback limit')
+                      value = response.text
+                      for tag in ('script', 'style'):
+                          value = re.sub(r'<' + tag + r'[\s\S]*?</' + tag + '>', ' ', value, flags=re.I)
+                      value = ' '.join(re.sub(r'<[^>]+>', ' ', value).split())
+                      print(json.dumps({'url':url,'resolved':response.url,'status':response.status_code,
+                          'sha256':hashlib.sha256(response.content).hexdigest(),
+                          'text_sha256':hashlib.sha256(value.encode()).hexdigest(),
+                          'retrieved_at':datetime.datetime.now(datetime.timezone.utc).isoformat(),
+                          'excerpt_present':excerpt in value,
+                          'taxonomy_and_locality':all(k in value for k in ('Corundum', 'Malawi, Africa', 'sapphire'))}))
+                  except (requests.RequestException, ValueError) as error:
+                      print(json.dumps({'url':url, 'error':type(error).__name__,
+                          'status':getattr(getattr(error, 'response', None), 'status_code', None)}))
+          PY
