@@ -1,2 +1,9 @@
 <?xml version='1.0' encoding='utf-8'?>
-<rss version="2.0"><channel><title>EXIMUTC reviewed industry news</title><link>https://news.eximutc.com/</link><description>Original EXIMUTC briefs with independently checked sources</description></channel></rss>
+<rss xmlns:media="http://search.yahoo.com/mrss/" version="2.0"><channel><title>EXIMUTC reviewed industry news</title><link>https://news.eximutc.com/</link><description>Original EXIMUTC briefs with independently checked sources</description><item><title>How microbial mats build the layers of a stromatolite</title><link>https://science.nasa.gov/resource/tumbiana-stromatolite/</link><guid>https://science.nasa.gov/resource/tumbiana-stromatolite/</guid><category>gemology</category><pubDate>Sat, 28 Nov 2026 19:30:00 -0500</pubDate><description>GEMOLOGY FACT: A stromatolite is a layered structure built through the activity of microbial mats. These communities can trap sediment or encourage minerals to precipitate. Repeated growth adds layers, which can remain visible in fossil examples.
+
+EXIMUTC view: Where a piece sold as fossil material shows layered patterns, compare the structure across several surfaces. A layered appearance is worth examining, but by itself does not identify an object as a stromatolite.
+
+Source: NASA Science
+https://science.nasa.gov/resource/tumbiana-stromatolite/
+
+Photo: Joseph H. Hartman / GeoDIL / Wikimedia Commons · CC0 · Galeros Formation, Grand Canyon</description><enclosure url="https://news.eximutc.com/assets/editorial/reviewed/2e503e8337b62310633d4c0a65630884f7612cb693b27e825e0e6906b8dadc98.jpg" length="866312" type="image/jpeg" /><media:content url="https://news.eximutc.com/assets/editorial/reviewed/2e503e8337b62310633d4c0a65630884f7612cb693b27e825e0e6906b8dadc98.jpg" type="image/jpeg" medium="image" width="2636" height="1772" fileSize="866312" /><media:credit>Joseph H. Hartman / GeoDIL / Wikimedia Commons · CC0 · Galeros Formation, Grand Canyon</media:credit></item></channel></rss>
