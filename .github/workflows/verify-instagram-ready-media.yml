@@ -1,0 +1,59 @@
+name: Verify the two existing native Instagram reserve packages
+on:
+  push:
+    branches: [verify/telegram-public-mirrors]
+    paths: [.github/workflows/verify-instagram-ready-media.yml]
+permissions: {}
+jobs:
+  verify:
+    runs-on: ubuntu-latest
+    timeout-minutes: 4
+    steps:
+      - name: Verify media bytes and the video audio stream
+        run: |
+          python3 - <<'PY'
+          from concurrent.futures import ThreadPoolExecutor
+          from hashlib import sha256
+          import json
+          import os
+          from pathlib import Path
+          import subprocess
+          from urllib.request import Request, urlopen
+
+          records = json.loads("[[\"diamond\",\"s1_jpeg\",\"https://news.eximutc.com/assets/social/b08c4776c54973138ac888a237ddf9fc76d0f643098665736f309dc719d3561c.jpg\",\"b08c4776c54973138ac888a237ddf9fc76d0f643098665736f309dc719d3561c\"],[\"diamond\",\"s2_jpeg\",\"https://news.eximutc.com/assets/social/c93d9b0dc7e3b3b1705720e3d36e593ca40acae83b9104fc49037d0c297e5847.jpg\",\"c93d9b0dc7e3b3b1705720e3d36e593ca40acae83b9104fc49037d0c297e5847\"],[\"diamond\",\"news_reel_mp4\",\"https://news.eximutc.com/assets/social/a84fd7d250f0d0e7cb5db2c50425afe7215621f23bd55ef6426ba04ae7ed8e4b.mp4\",\"a84fd7d250f0d0e7cb5db2c50425afe7215621f23bd55ef6426ba04ae7ed8e4b\"],[\"diamond\",\"s5\",\"https://news.eximutc.com/assets/social/67e562455ec371ec062338e401b9867244b34fa3cfc377f72a8f4300d0fb705a.mp4\",\"67e562455ec371ec062338e401b9867244b34fa3cfc377f72a8f4300d0fb705a\"],[\"quartz\",\"s1_jpeg\",\"https://news.eximutc.com/assets/social/bed0afbf52966353272ec39b33653fbb568f8e70e99c1cdcb63c6f85d1e6a3d3.jpg\",\"bed0afbf52966353272ec39b33653fbb568f8e70e99c1cdcb63c6f85d1e6a3d3\"],[\"quartz\",\"s2_jpeg\",\"https://news.eximutc.com/assets/social/ff521fee35451920957035cac92de8c385481ecc46c619db243ecc4091f09cb7.jpg\",\"ff521fee35451920957035cac92de8c385481ecc46c619db243ecc4091f09cb7\"],[\"quartz\",\"news_reel_mp4\",\"https://news.eximutc.com/assets/social/97a5244c42a73af61110486dbf76a5e87cfba095ff4400c211cd4eec8478b518.mp4\",\"97a5244c42a73af61110486dbf76a5e87cfba095ff4400c211cd4eec8478b518\"],[\"quartz\",\"s5\",\"https://news.eximutc.com/assets/social/31a0e508c845462e8541578839d8885a69f539f3ea18f645ddc458ebda80d2e7.mp4\",\"31a0e508c845462e8541578839d8885a69f539f3ea18f645ddc458ebda80d2e7\"]]")
+          def check(record):
+              subject, role, url, digest = record
+              file = Path(os.environ['RUNNER_TEMP']) / url.rsplit('/', 1)[-1]
+              with urlopen(Request(url, headers={'User-Agent': 'EXIMUTC media check'}), timeout=25) as response:
+                  if response.status != 200 or response.url != url:
+                      raise ValueError('Canonical media URL unavailable')
+                  expected_type = 'video/mp4' if file.suffix == '.mp4' else 'image/jpeg'
+                  if response.headers.get_content_type() != expected_type:
+                      raise ValueError('Media type changed')
+                  state = sha256()
+                  total = 0
+                  with file.open('wb') as output:
+                      while chunk := response.read(1024 * 1024):
+                          total += len(chunk)
+                          if total > 100_000_000:
+                              raise ValueError('Media exceeds readback limit')
+                          output.write(chunk)
+                          state.update(chunk)
+                  if state.hexdigest() != digest:
+                      raise ValueError('Hosted media SHA-256 changed')
+              summary = f'{subject}/{role}: HTTPS 200, MIME and SHA-256 match'
+              if file.suffix == '.mp4':
+                  output = subprocess.check_output(
+                      ['ffprobe', '-v', 'error', '-show_streams', '-show_format', '-of', 'json', str(file)],
+                      text=True,
+                  )
+                  media = json.loads(output)
+                  if not {'audio', 'video'}.issubset(stream['codec_type'] for stream in media['streams']):
+                      raise ValueError('Expected audio and video streams')
+                  summary += ', A/V streams present, duration ' + media['format']['duration'] + 's'
+              return summary
+
+          with ThreadPoolExecutor(max_workers=4) as pool:
+              for result in pool.map(check, records):
+                  print(result)
+          PY
