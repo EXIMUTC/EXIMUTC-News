@@ -7,33 +7,49 @@ permissions: {}
 jobs:
   verify:
     runs-on: ubuntu-latest
-    timeout-minutes: 3
+    timeout-minutes: 4
     steps:
-      - name: Check independent sources and exact evidence text
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - run: python -m pip install requests
+      - name: Compare two successive editorial readbacks
         run: |
-          python3 - <<'PY'
+          python - <<'PY'
+          import datetime
           import hashlib
           import json
           import re
-          from urllib.error import HTTPError, URLError
-          from urllib.request import Request, urlopen
+          import requests
 
-          for url, excerpt in json.loads("[[\"https://www.fao.org/4/ab726e/ab726e11.htm\",\"mantle piece graft tissue and the shell bead nucleus\"],[\"https://pmc.ncbi.nlm.nih.gov/articles/PMC6434816/\",\"a small piece of mantle tissue from a donor oyster\"]]"):
-              try:
-                  req = Request(url, headers={'User-Agent': 'EXIMUTC organic news publisher'})
-                  with urlopen(req, timeout=22) as result:
-                      html = result.read(7_000_001)
-                      if len(html) > 7_000_000:
-                          raise ValueError('article exceeds readback limit')
-                      final_url = result.url
-                  html = html.decode('utf-8', 'replace')
+          sources = [
+              ('https://www.fao.org/4/ab726e/ab726e11.htm',
+               'mantle piece graft tissue and the shell bead nucleus'),
+              ('https://pmc.ncbi.nlm.nih.gov/articles/PMC6434816/',
+               'a small piece of mantle tissue from a donor oyster'),
+          ]
+          for url, excerpt in sources:
+              hashes = []
+              for attempt in range(2):
+                  response = requests.get(url, headers={'User-Agent': 'EXIMUTC organic news publisher'}, timeout=22)
+                  response.raise_for_status()
+                  if len(response.content) > 7_000_000:
+                      raise SystemExit('article exceeds readback limit')
+                  value = response.text
                   for tag in ('script', 'style'):
-                      html = re.sub(r'<' + tag + r'[\s\S]*?</' + tag + '>', ' ', html, flags=re.I)
-                  text = ' '.join(re.sub(r'<[^>]+>', ' ', html).split())
-                  print(json.dumps({'url':url, 'resolved':final_url, 'excerpt_present':excerpt in text,
-                        'scope_text_sha256':hashlib.sha256(text.encode()).hexdigest(),
-                        'bead':bool(re.search(r'shell bead|inorganic bead', text, re.I)),
-                        'nacre':bool(re.search('nacre', text, re.I))}))
-              except (HTTPError, URLError, TimeoutError, ValueError) as exc:
-                  print(json.dumps({'url':url,'reason':type(exc).__name__,'status':getattr(exc,'code',None)}))
+                      value = re.sub(r'<' + tag + r'[\s\S]*?</' + tag + '>', ' ', value, flags=re.I)
+                  value = ' '.join(re.sub(r'<[^>]+>', ' ', value).split())
+                  text_hash = hashlib.sha256(value.encode()).hexdigest()
+                  print(json.dumps({
+                      'url': url, 'resolved': response.url, 'status': response.status_code,
+                      'encoding': response.encoding, 'text_sha256': text_hash,
+                      'content_sha256': hashlib.sha256(response.content).hexdigest(),
+                      'retrieved_at': datetime.datetime.now(datetime.timezone.utc).isoformat(),
+                      'excerpt_present': excerpt in value,
+                  }))
+                  if excerpt not in value:
+                      raise SystemExit('literal reviewed evidence missing')
+                  hashes.append(text_hash)
+              if hashes[0] != hashes[1]:
+                  raise SystemExit('full semantic text requires a stable primary article container')
           PY
