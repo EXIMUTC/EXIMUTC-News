@@ -1,0 +1,88 @@
+name: Identify the exact Pearl and Sapphire evidence failures
+on:
+  push:
+    branches: [verify/telegram-public-mirrors]
+    paths: [.github/workflows/verify-instagram-claim-scopes.yml]
+permissions: {}
+jobs:
+  verify:
+    runs-on: ubuntu-latest
+    timeout-minutes: 4
+    steps:
+      - name: Check previously reviewed published excerpts and their scope
+        run: |
+          python3 - <<'PY'
+          """Exact complete semantic-container text; no excerpt-only or fuzzy hash fallback."""
+          from html.parser import HTMLParser
+          
+          
+          def scoped_text(page, scope):
+              if (not isinstance(scope, dict) or set(scope) != {'tag','attribute','value'}
+                      or scope['tag'] not in {'div','main','article','section'}
+                      or scope['attribute'] not in {'id','class','data-ct-key'}
+                      or not isinstance(scope['value'], str) or not scope['value'].strip()):
+                  raise ValueError('INVALID_EVIDENCE_SCOPE')
+          
+              class Parser(HTMLParser):
+                  void = {'area','base','br','col','embed','hr','img','input','link','meta','param','source','track','wbr'}
+          
+                  def __init__(self):
+                      super().__init__(convert_charrefs=True)
+                      self.stack, self.parts, self.matches = [], [], 0
+          
+                  def handle_starttag(self, tag, attrs):
+                      attrs = dict(attrs)
+                      actual = attrs.get(scope['attribute']) or ''
+                      match = scope['value'] in actual.split() if scope['attribute'] == 'class' else actual == scope['value']
+                      if tag == scope['tag'] and match:
+                          self.matches += 1
+                          if self.matches > 1:
+                              raise ValueError('AMBIGUOUS_EVIDENCE_SCOPE')
+                          self.stack.append(tag)
+                      elif self.stack and tag not in self.void:
+                          self.stack.append(tag)
+          
+                  def handle_startendtag(self, tag, attrs):
+                      self.handle_starttag(tag, attrs)
+                      if tag not in self.void:
+                          self.handle_endtag(tag)
+          
+                  def handle_endtag(self, tag):
+                      if self.stack and tag in self.stack:
+                          if self.stack[-1] != tag:
+                              raise ValueError('MALFORMED_EVIDENCE_SCOPE')
+                          self.stack.pop()
+          
+                  def handle_data(self, value):
+                      if self.stack and not {'script','style','noscript'} & set(self.stack):
+                          self.parts.append(value)
+          
+              parser = Parser()
+              parser.feed(page)
+              parser.close()
+              text = ' '.join(' '.join(parser.parts).split())
+              if parser.matches != 1 or parser.stack or not text:
+                  raise ValueError('MISSING_OR_INCOMPLETE_EVIDENCE_SCOPE')
+              return text
+          
+          from hashlib import sha256
+          import json
+          from urllib.error import HTTPError, URLError
+          from urllib.request import Request, urlopen
+          
+          for item in json.loads("[{\"key\":\"pearl-s2\",\"url\":\"https://www.gia.edu/gia-news-research/differences-between-pearl-types\",\"scope\":{\"tag\":\"div\",\"attribute\":\"class\",\"value\":\"xl:hidden\"},\"expected\":\"1be5e692d0f0757ed8b125ceca5d31258bdbc87b9dc3874bec995dde0edfdb47\",\"excerpt\":\"a round shell bead and a piece of mantle tissue\"},{\"key\":\"pearl-s2\",\"url\":\"https://ocean.si.edu/ocean-life/invertebrates/pearls-wisdom\",\"scope\":{\"tag\":\"article\",\"attribute\":\"class\",\"value\":\"l-constrain\"},\"expected\":\"f69c70f48322b58f3f9b8bb2a1ef9ff842d8ab3bda2bf570b52cab346075147a\",\"excerpt\":\"a bead placed there by a human pearl farmer\"},{\"key\":\"sapphire-s1\",\"url\":\"https://gem-a.com/gem-hub/value-sapphires-blue/\",\"scope\":{\"tag\":\"div\",\"attribute\":\"class\",\"value\":\"elementor-widget-theme-post-content\"},\"expected\":\"9eacb6bf869ee0b3720352bb621c7caf0f4a219ff79f2a8150370c8e47a45c1d\",\"excerpt\":\"contains iron and titanium, it can appear blue\"},{\"key\":\"sapphire-s1\",\"url\":\"https://naturalhistory.si.edu/explore/collections/geogallery/10026479\",\"scope\":{\"tag\":\"div\",\"attribute\":\"class\",\"value\":\"meta-value__value\"},\"expected\":\"c793947d37c2e9bc3c38f9d8997417c543e52afe5aa6c18e8204d8d0f67c295d\",\"excerpt\":\"iron and titanium are responsible for the beautiful blue color of the sapphire.\"}]"):
+              try:
+                  req = Request(item['url'], headers={'User-Agent': 'EXIMUTC organic news publisher'})
+                  with urlopen(req, timeout=22) as response:
+                      raw = response.read(10_000_001)
+                      if len(raw) > 10_000_000:
+                          raise ValueError('page exceeds readback limit')
+                      text = scoped_text(raw.decode('utf-8', 'replace'), item['scope'])
+                      digest = sha256(text.encode()).hexdigest()
+                  print(json.dumps({'edition':item['key'], 'url':item['url'],
+                        'sha256':digest, 'digest_matches':digest == item['expected'],
+                        'excerpt_present':item['excerpt'] in text}))
+              except (HTTPError, URLError, ValueError, TimeoutError) as exc:
+                  print(json.dumps({'edition':item['key'], 'url':item['url'],
+                        'unavailable':type(exc).__name__, 'http':getattr(exc,'code',None)}))
+          PY
