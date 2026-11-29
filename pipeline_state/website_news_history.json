@@ -1637,5 +1637,35 @@
     "fingerprint": "f4aedfe901dad33462231c4c7b7df6373a955ad8ba3ef6e4b3d905a549953590",
     "published_at": "2026-11-28T00:36:12.632436+00:00",
     "website_release_slot": "2026-11-27-1930"
+  },
+  {
+    "title": "Lapis lazuli is a rock made of several minerals",
+    "summary": "GEMOLOGY FACT: Lapis lazuli is a rock rather than a single mineral. Lazurite, calcite and pyrite are three of its principal components.",
+    "market_view": "EXIMUTC view: Ask for a clear photo of the whole piece before evaluating how evenly the colors are distributed.",
+    "source_url": "https://www.gia.edu/lapis-lazuli",
+    "source": "Gemological Institute of America",
+    "image": {
+      "url": "https://ids.si.edu/ids/deliveryService/id/ark:/65665/m3d338eb4a4b30499097f1ad9cd6edf4db",
+      "mime_type": "image/jpeg",
+      "width": 1280,
+      "height": 1082,
+      "length": 226922,
+      "sha256": "fc67dcdfc15ef3a30c32eb91ec5d3e188775cb74bbd9ae13c8aa57dde4b2595e",
+      "license": "CC0-1.0",
+      "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "credit": "Illustration: An Afghan lazurite-bearing specimen with calcite and pyrite, NMNH 171593. Smithsonian National Museum of Natural History. CC0 1.0, unmodified.\nhttps://www.si.edu/object/nmnhmineralsciences_1108266\nhttps://creativecommons.org/publicdomain/zero/1.0/",
+      "approval_evidence_url": "https://www.si.edu/object/nmnhmineralsciences_1108266",
+      "source_page": "https://www.si.edu/object/nmnhmineralsciences_1108266",
+      "illustrative_only": true
+    },
+    "category": "gemology",
+    "prepared_at": "2026-11-29T01:09:02.970047+00:00",
+    "reviewer": "EXIMUTC website evergreen editorial registry",
+    "reviewed_at": "2026-11-29T01:09:02.970047+00:00",
+    "source_identity": "4cad94fea0ee6f15363526e3be76d5d5dcf24a423e3a9b2888ccd9b4126fc202",
+    "slug": "lapis-lazuli-is-a-rock-made-of-several-minerals-1f8c38cc",
+    "fingerprint": "1f8c38cc0261740d5b7aab94576567d731dfb06b0be882532a366008b92d497e",
+    "published_at": "2026-11-29T01:09:02.970047+00:00",
+    "website_release_slot": "2026-11-28-1930"
   }
 ]
