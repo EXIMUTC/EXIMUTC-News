@@ -1667,5 +1667,35 @@
     "fingerprint": "1f8c38cc0261740d5b7aab94576567d731dfb06b0be882532a366008b92d497e",
     "published_at": "2026-11-29T01:09:02.970047+00:00",
     "website_release_slot": "2026-11-28-1930"
+  },
+  {
+    "title": "Some peridot comes from stony-iron meteorites",
+    "summary": "GEMOLOGY FACT: Pallasites are stony-iron meteorites that can contain olivine crystals in a metal matrix. Transparent gem-quality olivine from some pallasites can be cut as peridot.",
+    "market_view": "EXIMUTC view: Request documented provenance when a seller describes a stone as meteoritic.",
+    "source_url": "https://www.gia.edu/gems-gemology/spring-2020-microworld-pallasitic-peridot-needle-like-inclusions",
+    "source": "Gemological Institute of America",
+    "image": {
+      "url": "https://live.staticflickr.com/2910/14795676815_c434e0a33e_b.jpg",
+      "mime_type": "image/jpeg",
+      "width": 1024,
+      "height": 681,
+      "length": 361827,
+      "sha256": "a1b95520fd13bc7157c95674987b609d160da4e2516d054f1296c65edf9e6465",
+      "license": "CC-BY-2.0",
+      "license_url": "https://creativecommons.org/licenses/by/2.0/",
+      "credit": "Illustration: “Pallasite (Esquel Meteorite) 3” by James St. John, showing a backlit polished slice. Flickr display rendition, unmodified. CC BY 2.0.\nhttps://www.flickr.com/photos/jsjgeology/14795676815\nhttps://creativecommons.org/licenses/by/2.0/",
+      "approval_evidence_url": "https://www.flickr.com/photos/jsjgeology/14795676815",
+      "source_page": "https://www.flickr.com/photos/jsjgeology/14795676815",
+      "illustrative_only": true
+    },
+    "category": "gemology",
+    "prepared_at": "2026-11-29T07:10:22.491587+00:00",
+    "reviewer": "EXIMUTC website evergreen editorial registry",
+    "reviewed_at": "2026-11-29T07:10:22.491587+00:00",
+    "source_identity": "8e98be335330092a1492a73243899f1cce3a7109a47cfc9f47ea95698b121537",
+    "slug": "some-peridot-comes-from-stony-iron-meteorites-91288544",
+    "fingerprint": "91288544a9216bd8cae86b82667dff468c867e7ee9466067923ecce297e16131",
+    "published_at": "2026-11-29T07:10:22.491587+00:00",
+    "website_release_slot": "2026-11-29-0130"
   }
 ]
