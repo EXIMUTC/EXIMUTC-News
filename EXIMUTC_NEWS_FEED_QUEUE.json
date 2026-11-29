@@ -5,6 +5,36 @@
   "priority": "BREAKING_OFFICIAL_GEMOLOGY_NEWS",
   "items": [
     {
+      "title": "Iris agate can show iridescence in transmitted light",
+      "summary": "GEMOLOGY FACT: Thin slices of some agates display iridescence when light passes through them. This variety is called iris agate.",
+      "market_view": "EXIMUTC view: Inspect a thin slice with light behind it to see how the effect looks.",
+      "source_url": "https://www.gia.edu/gems-gemology/summer-2025-phenomenal-gemstones",
+      "source": "Gemological Institute of America",
+      "image": {
+        "url": "https://ids.si.edu/ids/deliveryService/id/ark:/65665/m3f117df20c0364e238982e0ff2fe69514",
+        "mime_type": "image/jpeg",
+        "width": 2000,
+        "height": 1334,
+        "length": 168745,
+        "sha256": "df4432af70ed078c5e0413dcb7768635d3e48cd96b756aee96ea7f203f52a9a6",
+        "license": "CC0-1.0",
+        "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+        "credit": "Illustration: Iris agate slice, NMNH R9093. Smithsonian National Museum of Natural History. CC0 1.0, unmodified.\nhttps://naturalhistory.si.edu/object/nmnhmineralsciences_1177807\nhttps://creativecommons.org/publicdomain/zero/1.0/",
+        "approval_evidence_url": "https://naturalhistory.si.edu/object/nmnhmineralsciences_1177807",
+        "source_page": "https://naturalhistory.si.edu/object/nmnhmineralsciences_1177807",
+        "illustrative_only": true
+      },
+      "category": "gemology",
+      "prepared_at": "2026-11-29T13:12:58.247751+00:00",
+      "reviewer": "EXIMUTC website evergreen editorial registry",
+      "reviewed_at": "2026-11-29T13:12:58.247751+00:00",
+      "source_identity": "2b3e4dd0d9704d6e75d4955dff992a6938817efab07c3e40f2941576da7b025d",
+      "slug": "iris-agate-can-show-iridescence-in-transmitted-light-77521966",
+      "fingerprint": "775219660a80786151ac68e0847335a06c89ebb50ff90ab7cde6b2a74a24f00f",
+      "published_at": "2026-11-29T13:12:58.247751+00:00",
+      "website_release_slot": "2026-11-29-0730"
+    },
+    {
       "title": "Some peridot comes from stony-iron meteorites",
       "summary": "GEMOLOGY FACT: Pallasites are stony-iron meteorites that can contain olivine crystals in a metal matrix. Transparent gem-quality olivine from some pallasites can be cut as peridot.",
       "market_view": "EXIMUTC view: Request documented provenance when a seller describes a stone as meteoritic.",
@@ -1668,5 +1698,5 @@
     }
   ],
   "recovery_scope": "Website-only export of current independently fact-checked Daily News; no social replay",
-  "exported_latest_fingerprint": "91288544a9216bd8cae86b82667dff468c867e7ee9466067923ecce297e16131"
+  "exported_latest_fingerprint": "775219660a80786151ac68e0847335a06c89ebb50ff90ab7cde6b2a74a24f00f"
 }
