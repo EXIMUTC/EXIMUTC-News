@@ -5,6 +5,36 @@
   "priority": "BREAKING_OFFICIAL_GEMOLOGY_NEWS",
   "items": [
     {
+      "title": "Tanzanite can look bluer or more violet when turned",
+      "summary": "GEMOLOGY FACT: Tanzanite is pleochroic. Light passing through it in different crystal directions can show different colors, including blue and violet.",
+      "market_view": "EXIMUTC view: Compare the same stone face-up and from the side under a steady light.",
+      "source_url": "https://www.gia.edu/tanzanite-quality-factor",
+      "source": "Gemological Institute of America",
+      "image": {
+        "url": "https://ids.si.edu/ids/deliveryService/id/ark:/65665/m339feb8cc38d143079ac1201c09921eb5",
+        "mime_type": "image/jpeg",
+        "width": 1280,
+        "height": 960,
+        "length": 59798,
+        "sha256": "887a514790afcf7e10a6363403615c8b45bc94eadfe11ed1a89b67c235d829b4",
+        "license": "CC0-1.0",
+        "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+        "credit": "Illustration: Rough tanzanite specimen NMNH 149682. Smithsonian National Museum of Natural History. CC0 1.0, unmodified.\nhttps://naturalhistory.si.edu/object/nmnhmineralsciences_1087098\nhttps://creativecommons.org/publicdomain/zero/1.0/",
+        "approval_evidence_url": "https://naturalhistory.si.edu/object/nmnhmineralsciences_1087098",
+        "source_page": "https://naturalhistory.si.edu/object/nmnhmineralsciences_1087098",
+        "illustrative_only": true
+      },
+      "category": "gemology",
+      "prepared_at": "2026-11-29T19:09:39.368607+00:00",
+      "reviewer": "EXIMUTC website evergreen editorial registry",
+      "reviewed_at": "2026-11-29T19:09:39.368607+00:00",
+      "source_identity": "6b0e7b29761cbf9339ae952237b0ea2f4f556f9e56e213035aef1438367e2bde",
+      "slug": "tanzanite-can-look-bluer-or-more-violet-when-turned-223e3e06",
+      "fingerprint": "223e3e0648d8595de1e600bd0861a24a7ca6411363b50016dc715b4634237b79",
+      "published_at": "2026-11-29T19:09:39.368607+00:00",
+      "website_release_slot": "2026-11-29-1330"
+    },
+    {
       "title": "Iris agate can show iridescence in transmitted light",
       "summary": "GEMOLOGY FACT: Thin slices of some agates display iridescence when light passes through them. This variety is called iris agate.",
       "market_view": "EXIMUTC view: Inspect a thin slice with light behind it to see how the effect looks.",
@@ -1698,5 +1728,5 @@
     }
   ],
   "recovery_scope": "Website-only export of current independently fact-checked Daily News; no social replay",
-  "exported_latest_fingerprint": "775219660a80786151ac68e0847335a06c89ebb50ff90ab7cde6b2a74a24f00f"
+  "exported_latest_fingerprint": "223e3e0648d8595de1e600bd0861a24a7ca6411363b50016dc715b4634237b79"
 }
