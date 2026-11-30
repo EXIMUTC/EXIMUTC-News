@@ -1787,5 +1787,35 @@
     "fingerprint": "791205dcaad2fb53b8d393592c9dcd02df09a9e705b218faef0a05df15bba370",
     "published_at": "2026-11-30T01:10:47.902540+00:00",
     "website_release_slot": "2026-11-29-1930"
+  },
+  {
+    "title": "Cut rhodochrosite stalactites can reveal concentric bands",
+    "summary": "GEMOLOGY FACT: A cross section through a rhodochrosite stalactite can show concentric growth bands.",
+    "market_view": "EXIMUTC view: When comparing pieces for jewelry, look at how the cut frames the pattern.",
+    "source_url": "https://www.jgeosci.org/detail/jgeosci.354",
+    "source": "Journal of Geosciences",
+    "image": {
+      "url": "https://ids.si.edu/ids/deliveryService/id/ark:/65665/m353ee618dc2ea4f2094885d2efb67b0cc",
+      "mime_type": "image/jpeg",
+      "width": 2000,
+      "height": 1334,
+      "length": 198254,
+      "sha256": "29907d8f7064bad92fb5fc90c8b9e1642088a519e17403209625eca44e240add",
+      "license": "CC0-1.0",
+      "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "credit": "Illustration: Cross-section of banded rhodochrosite from Catamarca, NMNH C7113. Smithsonian National Museum of Natural History. CC0 1.0, unmodified.\nhttps://naturalhistory.si.edu/object/nmnhmineralsciences_1156340\nhttps://creativecommons.org/publicdomain/zero/1.0/",
+      "approval_evidence_url": "https://naturalhistory.si.edu/object/nmnhmineralsciences_1156340",
+      "source_page": "https://naturalhistory.si.edu/object/nmnhmineralsciences_1156340",
+      "illustrative_only": true
+    },
+    "category": "gemology",
+    "prepared_at": "2026-11-30T07:17:26.354333+00:00",
+    "reviewer": "EXIMUTC website evergreen editorial registry",
+    "reviewed_at": "2026-11-30T07:17:26.354333+00:00",
+    "source_identity": "5438a2d7f849e52386c82f25f059341949b8781fddab2b703978233c6bc7b103",
+    "slug": "cut-rhodochrosite-stalactites-can-reveal-concentric-bands-71b97519",
+    "fingerprint": "71b97519800c01c789eb61b4e5f015a4897f4d244ba822fcbb087bbd7b1d746c",
+    "published_at": "2026-11-30T07:17:26.354333+00:00",
+    "website_release_slot": "2026-11-30-0130"
   }
 ]
