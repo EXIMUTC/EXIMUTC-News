@@ -1907,5 +1907,35 @@
     "fingerprint": "156a98d5a7fbd42b706cb91bdc7a2cd97e171cf1afb0ece49d5f2377b3a2819d",
     "published_at": "2026-12-02T13:17:09.430757+00:00",
     "website_release_slot": "2026-12-02-0730"
+  },
+  {
+    "title": "Malachite can show concentric green bands",
+    "summary": "GEMOLOGY FACT: Malachite can grow in concentrically banded green aggregates. A polished slice can make the banding easy to see.",
+    "market_view": "EXIMUTC view: For a cabochon with a prominent pattern, check where the bands meet the edge of the cut.",
+    "source_url": "https://www.gia.edu/gems-gemology/winter-2025-lab-notes-cuprite-with-malachite-inclusions",
+    "source": "Gemological Institute of America",
+    "image": {
+      "url": "https://ids.si.edu/ids/deliveryService/id/ark:/65665/m3392ce0bb2a8e42a4b070e5f4339b8da5",
+      "mime_type": "image/jpeg",
+      "width": 1334,
+      "height": 2000,
+      "length": 209909,
+      "sha256": "513af6fd9cf4addc5d1b819a713751d94b284d6f279db47d8a216b9b43053015",
+      "license": "CC0-1.0",
+      "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "credit": "Illustration: Polished malachite slab, NMNH C6807. Smithsonian National Museum of Natural History. CC0 1.0, unmodified.\nhttps://naturalhistory.si.edu/object/nmnhmineralsciences_1155989\nhttps://creativecommons.org/publicdomain/zero/1.0/",
+      "approval_evidence_url": "https://naturalhistory.si.edu/object/nmnhmineralsciences_1155989",
+      "source_page": "https://naturalhistory.si.edu/object/nmnhmineralsciences_1155989",
+      "illustrative_only": true
+    },
+    "category": "gemology",
+    "prepared_at": "2026-12-02T19:17:35.508479+00:00",
+    "reviewer": "EXIMUTC website evergreen editorial registry",
+    "reviewed_at": "2026-12-02T19:17:35.508479+00:00",
+    "source_identity": "a717e7ae61839935aeef6721f949b7abe649c2c978fceef9fd2370a3fd47655d",
+    "slug": "malachite-can-show-concentric-green-bands-19648c81",
+    "fingerprint": "19648c811cbca0424b9aa524478a0b21d45de30ad538180af09d23a02465fee2",
+    "published_at": "2026-12-02T19:17:35.508479+00:00",
+    "website_release_slot": "2026-12-02-1330"
   }
 ]
