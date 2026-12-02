@@ -1847,5 +1847,35 @@
     "fingerprint": "436ddc7f2d718f6cf14d3180c5ddb8ee9dc8a6288908e23e777784cc6b5aba08",
     "published_at": "2026-11-30T13:16:07.275735+00:00",
     "website_release_slot": "2026-11-30-0730"
+  },
+  {
+    "title": "Color and inclusions both matter in emerald",
+    "summary": "GEMOLOGY FACT: Emerald often contains inclusions and fractures, while attractive green color remains a central quality factor.",
+    "market_view": "EXIMUTC view: Compare color, transparency and enhancement disclosures together.",
+    "source_url": "https://www.gia.edu/emerald-quality-factor",
+    "source": "Gemological Institute of America",
+    "image": {
+      "url": "https://ids.si.edu/ids/deliveryService?id=https%3A%2F%2Fcollections.nmnh.si.edu%2Fmedia%2F%3Firn%3D13069321",
+      "mime_type": "image/jpeg",
+      "length": 63096,
+      "width": 2118,
+      "height": 1643,
+      "sha256": "147fa7292597d199184dd96c5fddbe367a9f821d2def20c3b7cc5706b7158516",
+      "credit": "Illustration: Emerald, Madagascar, 7.30 ct (NMNH G11620-00). Smithsonian National Museum of Natural History, CC0 1.0, unmodified.\nhttps://naturalhistory.si.edu/object/nmnhmineralsciences_14272072\nhttps://creativecommons.org/publicdomain/zero/1.0/",
+      "license": "CC0-1.0",
+      "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "approval_evidence_url": "https://naturalhistory.si.edu/object/nmnhmineralsciences_14272072",
+      "source_page": "https://naturalhistory.si.edu/object/nmnhmineralsciences_14272072",
+      "illustrative_only": true
+    },
+    "category": "gemology",
+    "prepared_at": "2026-12-02T07:10:40.792271+00:00",
+    "reviewer": "EXIMUTC evergreen editorial registry; live evidence rechecked",
+    "reviewed_at": "2026-12-02T07:10:40.792271+00:00",
+    "source_identity": "6a5963fcbe943f289eb1a101c62547b655149377b3afc42ac6790870ff2245c6",
+    "slug": "color-and-inclusions-both-matter-in-emerald-763d4e54",
+    "fingerprint": "763d4e54d0679af1ce23313032fc11da851b7b97b4f621bfee85bde94588e26f",
+    "published_at": "2026-12-02T07:10:40.792271+00:00",
+    "website_release_slot": "2026-12-02-0130"
   }
 ]
