@@ -1,9 +1,2 @@
 <?xml version='1.0' encoding='utf-8'?>
-<rss xmlns:media="http://search.yahoo.com/mrss/" version="2.0"><channel><title>EXIMUTC reviewed industry news</title><link>https://news.eximutc.com/</link><description>Original EXIMUTC briefs with independently checked sources</description><item><title>Why dark flint appears inside pale chalk</title><link>https://webapps.bgs.ac.uk/bgsrcs/rcs_details.cfm?code=FLNT</link><guid>https://webapps.bgs.ac.uk/bgsrcs/rcs_details.cfm?code=FLNT</guid><category>gemology</category><pubDate>Tue, 01 Dec 2026 01:30:00 -0500</pubDate><description>GEMOLOGY FACT: Flint is a dark, fine-grained form of chert. In chalk deposits, it commonly occurs in rounded nodules or in bands. A nodule can stand out sharply against the much paler chalk around it.
-
-EXIMUTC view: Look at the boundary between the flint and its host rock. The contrast is useful context even when only one side of a loose specimen is visible.
-
-Source: British Geological Survey
-https://webapps.bgs.ac.uk/bgsrcs/rcs_details.cfm?code=FLNT
-
-Photo: Nessa Eull / GeoDIL / Ward’s University Rock Collection · CC0</description><enclosure url="https://geodil.dperkins.org/i/482.jpg" length="671996" type="image/jpeg" /><media:content url="https://geodil.dperkins.org/i/482.jpg" type="image/jpeg" medium="image" width="2386" height="1777" fileSize="671996" /><media:credit>Nessa Eull / GeoDIL / Ward’s University Rock Collection · CC0</media:credit></item></channel></rss>
+<rss version="2.0"><channel><title>EXIMUTC reviewed industry news</title><link>https://news.eximutc.com/</link><description>Original EXIMUTC briefs with independently checked sources</description></channel></rss>
