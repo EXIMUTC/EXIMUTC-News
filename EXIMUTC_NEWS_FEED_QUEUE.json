@@ -5,6 +5,36 @@
   "priority": "BREAKING_OFFICIAL_GEMOLOGY_NEWS",
   "items": [
     {
+      "title": "Amber can preserve insects in fine detail",
+      "summary": "GEMOLOGY FACT: Insect inclusions in amber can preserve fine details of the body.",
+      "market_view": "EXIMUTC view: Use a loupe and transmitted light to look at the inclusion from several angles.",
+      "source_url": "https://www.nhm.ac.uk/discover/news/2025/september/ancient-insects-trapped-amber-discovered-south-america-first-time.html",
+      "source": "Natural History Museum",
+      "image": {
+        "url": "https://ids.si.edu/ids/deliveryService/id/ark:/65665/m3c2733aabec8e439d93819353b6c0bee8",
+        "mime_type": "image/jpeg",
+        "width": 2000,
+        "height": 1500,
+        "length": 190577,
+        "sha256": "a76aab3911021d07b4994f679102a394f94d5b4eac9997bdac47a210404e2704",
+        "license": "CC0-1.0",
+        "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+        "credit": "Illustration: Winged insect preserved in amber from the Smithsonian amber collection. Smithsonian National Museum of Natural History. CC0 1.0, unmodified.\nhttps://www.si.edu/object/amber-collection:nmnhpaleobiology_13358735\nhttps://creativecommons.org/publicdomain/zero/1.0/",
+        "approval_evidence_url": "https://www.si.edu/object/amber-collection:nmnhpaleobiology_13358735",
+        "source_page": "https://www.si.edu/object/amber-collection:nmnhpaleobiology_13358735",
+        "illustrative_only": true
+      },
+      "category": "gemology",
+      "prepared_at": "2026-12-02T13:17:09.430757+00:00",
+      "reviewer": "EXIMUTC website evergreen editorial registry",
+      "reviewed_at": "2026-12-02T13:17:09.430757+00:00",
+      "source_identity": "91e67e483f252d15a5124fabe7a30a30d2329dc9eb548409a0d8347799105d67",
+      "slug": "amber-can-preserve-insects-in-fine-detail-156a98d5",
+      "fingerprint": "156a98d5a7fbd42b706cb91bdc7a2cd97e171cf1afb0ece49d5f2377b3a2819d",
+      "published_at": "2026-12-02T13:17:09.430757+00:00",
+      "website_release_slot": "2026-12-02-0730"
+    },
+    {
       "title": "Color and inclusions both matter in emerald",
       "summary": "GEMOLOGY FACT: Emerald often contains inclusions and fractures, while attractive green color remains a central quality factor.",
       "market_view": "EXIMUTC view: Compare color, transparency and enhancement disclosures together.",
@@ -1848,5 +1878,5 @@
     }
   ],
   "recovery_scope": "Website-only export of current independently fact-checked Daily News; no social replay",
-  "exported_latest_fingerprint": "763d4e54d0679af1ce23313032fc11da851b7b97b4f621bfee85bde94588e26f"
+  "exported_latest_fingerprint": "156a98d5a7fbd42b706cb91bdc7a2cd97e171cf1afb0ece49d5f2377b3a2819d"
 }
