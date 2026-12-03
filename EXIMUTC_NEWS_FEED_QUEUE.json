@@ -5,6 +5,36 @@
   "priority": "BREAKING_OFFICIAL_GEMOLOGY_NEWS",
   "items": [
     {
+      "title": "Rutile can form golden needles inside quartz",
+      "summary": "GEMOLOGY FACT: Rutile can grow as fine, needle-like crystals inside quartz. Golden rutile needles are a feature of some rutilated quartz.",
+      "market_view": "EXIMUTC view: Examine the needles and the transparency of the host quartz under directional light.",
+      "source_url": "https://www.gia.edu/gems-gemology/winter-2018-microworld-prismatic-rutile-in-quartz",
+      "source": "Gemological Institute of America",
+      "image": {
+        "url": "https://live.staticflickr.com/4176/34510806931_278f326f84_b.jpg",
+        "mime_type": "image/jpeg",
+        "width": 1024,
+        "height": 806,
+        "length": 401034,
+        "sha256": "dcbb13c1a2166b33df0636305225dd108ce376e47b7082122ee47325a0bf6f6a",
+        "license": "CC-BY-2.0",
+        "license_url": "https://creativecommons.org/licenses/by/2.0/",
+        "credit": "Illustration: “Rutilated quartz (Minas Gerais, Brazil) 4” by James St. John. Flickr display rendition, unmodified. CC BY 2.0.\nhttps://www.flickr.com/photos/47445767@N05/34510806931\nhttps://creativecommons.org/licenses/by/2.0/",
+        "approval_evidence_url": "https://www.flickr.com/photos/47445767@N05/34510806931",
+        "source_page": "https://www.flickr.com/photos/47445767@N05/34510806931",
+        "illustrative_only": true
+      },
+      "category": "gemology",
+      "prepared_at": "2026-12-03T01:11:00.146196+00:00",
+      "reviewer": "EXIMUTC website evergreen editorial registry",
+      "reviewed_at": "2026-12-03T01:11:00.146196+00:00",
+      "source_identity": "c7947cca619f91391a7736fed88e0d86ca3eddd8a827eda057c851482fc24872",
+      "slug": "rutile-can-form-golden-needles-inside-quartz-2883aab4",
+      "fingerprint": "2883aab43486eed6901d5be6cc1f9a855dca93787409ed3e64e0e09effb2a202",
+      "published_at": "2026-12-03T01:11:00.146196+00:00",
+      "website_release_slot": "2026-12-02-1930"
+    },
+    {
       "title": "Malachite can show concentric green bands",
       "summary": "GEMOLOGY FACT: Malachite can grow in concentrically banded green aggregates. A polished slice can make the banding easy to see.",
       "market_view": "EXIMUTC view: For a cabochon with a prominent pattern, check where the bands meet the edge of the cut.",
@@ -1908,5 +1938,5 @@
     }
   ],
   "recovery_scope": "Website-only export of current independently fact-checked Daily News; no social replay",
-  "exported_latest_fingerprint": "19648c811cbca0424b9aa524478a0b21d45de30ad538180af09d23a02465fee2"
+  "exported_latest_fingerprint": "2883aab43486eed6901d5be6cc1f9a855dca93787409ed3e64e0e09effb2a202"
 }
