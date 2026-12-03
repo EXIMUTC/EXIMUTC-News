@@ -2027,5 +2027,35 @@
     "fingerprint": "7f8faf0d56bebd1bf53c34e032e05352a3a21aaab8fd3286f36076983ae9ac76",
     "published_at": "2026-12-03T13:13:18.689620+00:00",
     "website_release_slot": "2026-12-03-0730"
+  },
+  {
+    "title": "Spessartine garnet can be a vivid orange",
+    "summary": "GEMOLOGY FACT: Spessartine is a garnet species that can have bright orange or yellowish-orange color.",
+    "market_view": "EXIMUTC view: Compare orange garnets under consistent light and request documented identification for an important purchase.",
+    "source_url": "https://www.gia.edu/gems-gemology/winter-2001-spessartine-garnet-california-laurs",
+    "source": "Gemological Institute of America",
+    "image": {
+      "url": "https://live.staticflickr.com/65535/51647414888_d7ca47d28e_b.jpg",
+      "mime_type": "image/jpeg",
+      "width": 1024,
+      "height": 506,
+      "length": 105897,
+      "sha256": "3b4dd9c4020cf080987de01f036c52937188cbc6ae866a116ec168208d2e555a",
+      "license": "CC-BY-2.0",
+      "license_url": "https://creativecommons.org/licenses/by/2.0/",
+      "credit": "Illustration: “Orange spessartine garnet 2” by James St. John. Flickr display rendition, unmodified. CC BY 2.0.\nhttps://www.flickr.com/photos/47445767@N05/51647414888\nhttps://creativecommons.org/licenses/by/2.0/",
+      "approval_evidence_url": "https://www.flickr.com/photos/47445767@N05/51647414888",
+      "source_page": "https://www.flickr.com/photos/47445767@N05/51647414888",
+      "illustrative_only": true
+    },
+    "category": "gemology",
+    "prepared_at": "2026-12-03T19:17:35.584649+00:00",
+    "reviewer": "EXIMUTC website evergreen editorial registry",
+    "reviewed_at": "2026-12-03T19:17:35.584649+00:00",
+    "source_identity": "9e976b8e52ed04225c3734183ad9dd6362136638a4dc0f52b252327674590d2b",
+    "slug": "spessartine-garnet-can-be-a-vivid-orange-74a90514",
+    "fingerprint": "74a90514916205f3e9f206edec0a2584d424dc1ac1a7c621b1eeaf9071304ee4",
+    "published_at": "2026-12-03T19:17:35.584649+00:00",
+    "website_release_slot": "2026-12-03-1330"
   }
 ]
