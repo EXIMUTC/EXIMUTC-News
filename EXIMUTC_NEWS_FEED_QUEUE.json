@@ -5,6 +5,36 @@
   "priority": "BREAKING_OFFICIAL_GEMOLOGY_NEWS",
   "items": [
     {
+      "title": "Nickel helps give chrysoprase its green color",
+      "summary": "GEMOLOGY FACT: Chrysoprase is a green variety of chalcedony whose color is associated with nickel.",
+      "market_view": "EXIMUTC view: Evaluate translucency and evenness of color in person if there is a material difference in asking prices.",
+      "source_url": "https://www.gia.edu/gems-gemology/spring-2026-gemnews-new-chrysoprase-production-australia",
+      "source": "Gemological Institute of America",
+      "image": {
+        "url": "https://news.eximutc.com/assets/editorial/reviewed/a6a61963c86c79b3342c3e6257c0bdc92f80a29882cbef324d891b45ffe9890f.jpg",
+        "mime_type": "image/jpeg",
+        "width": 2048,
+        "height": 1536,
+        "length": 183275,
+        "sha256": "a6a61963c86c79b3342c3e6257c0bdc92f80a29882cbef324d891b45ffe9890f",
+        "license": "CC-BY-2.0",
+        "license_url": "https://creativecommons.org/licenses/by/2.0/",
+        "credit": "Illustration: “Chrysoprase” by Jarno on Flickr. Australian specimen. CC BY 2.0, unmodified.\nhttps://www.flickr.com/photos/25326737@N00/177996150\nhttps://creativecommons.org/licenses/by/2.0/",
+        "approval_evidence_url": "https://www.flickr.com/photos/25326737@N00/177996150",
+        "source_page": "https://www.flickr.com/photos/25326737@N00/177996150",
+        "illustrative_only": true
+      },
+      "category": "gemology",
+      "prepared_at": "2026-12-03T13:13:18.689620+00:00",
+      "reviewer": "EXIMUTC website evergreen editorial registry",
+      "reviewed_at": "2026-12-03T13:13:18.689620+00:00",
+      "source_identity": "5b5cea060f4da1676533a307917de0f7cbb6f4702b35f2218b71164f7bf2b18e",
+      "slug": "nickel-helps-give-chrysoprase-its-green-color-7f8faf0d",
+      "fingerprint": "7f8faf0d56bebd1bf53c34e032e05352a3a21aaab8fd3286f36076983ae9ac76",
+      "published_at": "2026-12-03T13:13:18.689620+00:00",
+      "website_release_slot": "2026-12-03-0730"
+    },
+    {
       "title": "Obsidian is a natural volcanic glass",
       "summary": "GEMOLOGY FACT: Obsidian forms when silica-rich lava cools rapidly. The resulting natural glass can contain minute crystals that give it distinctive patterns.",
       "market_view": "EXIMUTC view: For a polished piece, ask for a close-up of the edges. Obsidian takes a good polish and can chip because it is brittle.",
@@ -1968,5 +1998,5 @@
     }
   ],
   "recovery_scope": "Website-only export of current independently fact-checked Daily News; no social replay",
-  "exported_latest_fingerprint": "39057f96f12b2594921e3363e65d0d487ad1283e6cb01fd11e9ce63e203046db"
+  "exported_latest_fingerprint": "7f8faf0d56bebd1bf53c34e032e05352a3a21aaab8fd3286f36076983ae9ac76"
 }
