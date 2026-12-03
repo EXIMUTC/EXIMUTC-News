@@ -1,2 +1,9 @@
 <?xml version='1.0' encoding='utf-8'?>
-<rss version="2.0"><channel><title>EXIMUTC reviewed industry news</title><link>https://news.eximutc.com/</link><description>Original EXIMUTC briefs with independently checked sources</description></channel></rss>
+<rss xmlns:media="http://search.yahoo.com/mrss/" version="2.0"><channel><title>EXIMUTC reviewed industry news</title><link>https://news.eximutc.com/</link><description>Original EXIMUTC briefs with independently checked sources</description><item><title>Where bloodstone gets its red specks</title><link>https://www.gia.edu/birthstones/march-birthstones</link><guid>https://www.gia.edu/birthstones/march-birthstones</guid><category>gemology</category><pubDate>Thu, 03 Dec 2026 01:30:00 -0500</pubDate><description>GEMOLOGY FACT: Bloodstone, also called heliotrope, is traditionally a dark green variety of chalcedony. Its red specks come from iron oxide inclusions. The sharp contrast between the spots and the surrounding material gives the stone its name.
+
+EXIMUTC view: Examine the sample in even light and note how the spots are distributed. A photograph can show the design contrast, but color alone does not establish identity, treatment, or origin.
+
+Source: Gemological Institute of America
+https://www.gia.edu/birthstones/march-birthstones
+
+Photo: Shannon Heinle / GeoDIL / University of North Dakota Mineralogy Collection · CC0</description><enclosure url="https://geodil.dperkins.org/i/709.jpg" length="539357" type="image/jpeg" /><media:content url="https://geodil.dperkins.org/i/709.jpg" type="image/jpeg" medium="image" width="1670" height="1387" fileSize="539357" /><media:credit>Shannon Heinle / GeoDIL / University of North Dakota Mineralogy Collection · CC0</media:credit></item></channel></rss>
