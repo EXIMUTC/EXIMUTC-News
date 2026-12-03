@@ -5,6 +5,36 @@
   "priority": "BREAKING_OFFICIAL_GEMOLOGY_NEWS",
   "items": [
     {
+      "title": "Obsidian is a natural volcanic glass",
+      "summary": "GEMOLOGY FACT: Obsidian forms when silica-rich lava cools rapidly. The resulting natural glass can contain minute crystals that give it distinctive patterns.",
+      "market_view": "EXIMUTC view: For a polished piece, ask for a close-up of the edges. Obsidian takes a good polish and can chip because it is brittle.",
+      "source_url": "https://www.gia.edu/gems-gemology/spring-2025-gemnews-bubble-obsidian-armenia",
+      "source": "Gemological Institute of America",
+      "image": {
+        "url": "https://ids.si.edu/ids/deliveryService/id/ark:/65665/m31f8544c1584948c2aaa080ae56d38025",
+        "mime_type": "image/jpeg",
+        "width": 1280,
+        "height": 870,
+        "length": 168963,
+        "sha256": "89e7c9cd43ea4053bb9519b492cbc54a26161c71549442b96ac78c89c6cd9d20",
+        "license": "CC0-1.0",
+        "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+        "credit": "Illustration: Snowflake obsidian specimen, Smithsonian National Museum of Natural History Education and Outreach collection. CC0 1.0, unmodified.\nhttps://www.si.edu/object/igneous-rock-snowflake-obsidian%3Anmnheducation_11656228\nhttps://creativecommons.org/publicdomain/zero/1.0/",
+        "approval_evidence_url": "https://www.si.edu/object/igneous-rock-snowflake-obsidian%3Anmnheducation_11656228",
+        "source_page": "https://www.si.edu/object/igneous-rock-snowflake-obsidian%3Anmnheducation_11656228",
+        "illustrative_only": true
+      },
+      "category": "gemology",
+      "prepared_at": "2026-12-03T07:18:15.439001+00:00",
+      "reviewer": "EXIMUTC website evergreen editorial registry",
+      "reviewed_at": "2026-12-03T07:18:15.439001+00:00",
+      "source_identity": "4ab157b757f0c37a8398e5fcabfeedc5c115656189b1ae5c7d706ca041d1a73d",
+      "slug": "obsidian-is-a-natural-volcanic-glass-39057f96",
+      "fingerprint": "39057f96f12b2594921e3363e65d0d487ad1283e6cb01fd11e9ce63e203046db",
+      "published_at": "2026-12-03T07:18:15.439001+00:00",
+      "website_release_slot": "2026-12-03-0130"
+    },
+    {
       "title": "Rutile can form golden needles inside quartz",
       "summary": "GEMOLOGY FACT: Rutile can grow as fine, needle-like crystals inside quartz. Golden rutile needles are a feature of some rutilated quartz.",
       "market_view": "EXIMUTC view: Examine the needles and the transparency of the host quartz under directional light.",
@@ -1938,5 +1968,5 @@
     }
   ],
   "recovery_scope": "Website-only export of current independently fact-checked Daily News; no social replay",
-  "exported_latest_fingerprint": "2883aab43486eed6901d5be6cc1f9a855dca93787409ed3e64e0e09effb2a202"
+  "exported_latest_fingerprint": "39057f96f12b2594921e3363e65d0d487ad1283e6cb01fd11e9ce63e203046db"
 }
