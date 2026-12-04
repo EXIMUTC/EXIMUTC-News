@@ -5,6 +5,36 @@
   "priority": "BREAKING_OFFICIAL_GEMOLOGY_NEWS",
   "items": [
     {
+      "title": "Amazonite is a blue-green variety of microcline",
+      "summary": "GEMOLOGY FACT: Amazonite is the blue-green variety of microcline, a potassium feldspar. Gem material can range from translucent to opaque.",
+      "market_view": "EXIMUTC view: Ask whether the stone was impregnated before comparing pieces. Gemological analysis has documented this treatment in material sold as amazonite.",
+      "source_url": "https://www.gia.edu/gems-gemology/fall-2017-gemnews-impregnated-amazonite",
+      "source": "Gemological Institute of America",
+      "image": {
+        "url": "https://ids.si.edu/ids/deliveryService/id/ark:/65665/m3592d18b456c841258d45e685f5560948",
+        "mime_type": "image/jpeg",
+        "width": 2000,
+        "height": 1334,
+        "length": 146102,
+        "sha256": "6bca3aceb2bac58f8d9fd7c00add391a9c4cfc772fea0bae91b88ecfe9d058e2",
+        "license": "CC0-1.0",
+        "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+        "credit": "Illustration: Amazonite specimen NMNH 170972, Smithsonian National Museum of Natural History. CC0 1.0, unmodified.\nhttps://www.si.edu/object/microcline-var-amazonite%3Anmnhmineralsciences_1107641\nhttps://creativecommons.org/publicdomain/zero/1.0/",
+        "approval_evidence_url": "https://www.si.edu/object/microcline-var-amazonite%3Anmnhmineralsciences_1107641",
+        "source_page": "https://www.si.edu/object/microcline-var-amazonite%3Anmnhmineralsciences_1107641",
+        "illustrative_only": true
+      },
+      "category": "gemology",
+      "prepared_at": "2026-12-04T01:20:03.286874+00:00",
+      "reviewer": "EXIMUTC website evergreen editorial registry",
+      "reviewed_at": "2026-12-04T01:20:03.286874+00:00",
+      "source_identity": "6bc7cf145065fe98e03ba29bb78b3e65a6ee4693f8d1dfbed854720b9a75d6d9",
+      "slug": "amazonite-is-a-blue-green-variety-of-microcline-0b89e335",
+      "fingerprint": "0b89e335323dfcf1e4b878aaa11eb6259ee012f84fe5dcc17853f3f59b75a9cb",
+      "published_at": "2026-12-04T01:20:03.286874+00:00",
+      "website_release_slot": "2026-12-03-1930"
+    },
+    {
       "title": "Spessartine garnet can be a vivid orange",
       "summary": "GEMOLOGY FACT: Spessartine is a garnet species that can have bright orange or yellowish-orange color.",
       "market_view": "EXIMUTC view: Compare orange garnets under consistent light and request documented identification for an important purchase.",
@@ -2028,5 +2058,5 @@
     }
   ],
   "recovery_scope": "Website-only export of current independently fact-checked Daily News; no social replay",
-  "exported_latest_fingerprint": "74a90514916205f3e9f206edec0a2584d424dc1ac1a7c621b1eeaf9071304ee4"
+  "exported_latest_fingerprint": "0b89e335323dfcf1e4b878aaa11eb6259ee012f84fe5dcc17853f3f59b75a9cb"
 }
