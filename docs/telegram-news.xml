@@ -1,9 +1,2 @@
 <?xml version='1.0' encoding='utf-8'?>
-<rss xmlns:media="http://search.yahoo.com/mrss/" version="2.0"><channel><title>EXIMUTC reviewed industry news</title><link>https://news.eximutc.com/</link><description>Original EXIMUTC briefs with independently checked sources</description><item><title>The branching patterns inside moss agate</title><link>https://geodil.dperkins.org/h/41.html</link><guid>https://geodil.dperkins.org/h/41.html</guid><category>gemology</category><pubDate>Sat, 05 Dec 2026 19:30:00 -0500</pubDate><description>GEMOLOGY FACT: The tree-like patterns in some moss agates are mineral inclusions. In the pictured Montana specimen, the dark branches are identified as pyrolusite, a manganese oxide, in translucent chalcedony. The plant-like shape comes from the way the mineral deposit branches.
-
-EXIMUTC view: Look for the contrast between the branches and the host stone under diffuse light. Examine both sides of a polished piece, and avoid identifying an inclusion solely from its outline.
-
-Source: GeoDIL / University of North Dakota Mineralogy Collection
-https://geodil.dperkins.org/h/41.html
-
-Photo: Shannon Heinle / GeoDIL, University of North Dakota Mineralogy Collection / Wikimedia Commons · CC0</description><enclosure url="https://news.eximutc.com/assets/editorial/reviewed/4eab3c27e98cea7cbd87620159e320071a15277bd218845ce140e3a759d855cc.jpg" length="986474" type="image/jpeg" /><media:content url="https://news.eximutc.com/assets/editorial/reviewed/4eab3c27e98cea7cbd87620159e320071a15277bd218845ce140e3a759d855cc.jpg" type="image/jpeg" medium="image" width="3040" height="2016" fileSize="986474" /><media:credit>Shannon Heinle / GeoDIL, University of North Dakota Mineralogy Collection / Wikimedia Commons · CC0</media:credit></item></channel></rss>
+<rss version="2.0"><channel><title>EXIMUTC reviewed industry news</title><link>https://news.eximutc.com/</link><description>Original EXIMUTC briefs with independently checked sources</description></channel></rss>
