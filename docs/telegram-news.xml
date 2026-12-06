@@ -1,9 +1,2 @@
 <?xml version='1.0' encoding='utf-8'?>
-<rss xmlns:media="http://search.yahoo.com/mrss/" version="2.0"><channel><title>EXIMUTC reviewed industry news</title><link>https://news.eximutc.com/</link><description>Original EXIMUTC briefs with independently checked sources</description><item><title>What creates the sparkle in aventurine quartz</title><link>https://geology.com/gemstones/aventurine/</link><guid>https://geology.com/gemstones/aventurine/</guid><category>gemology</category><pubDate>Sun, 06 Dec 2026 13:30:00 -0500</pubDate><description>GEMOLOGY FACT: In aventurine quartz or quartzite, light can reflect from tiny plate-like inclusions and create a glitter known as aventurescence. In some green material, the reflective inclusions are flakes of a chromium-bearing mica called fuchsite.
-
-EXIMUTC view: Move the stone slowly under diffuse light and note whether the sparkle appears in particular directions. Say what you observe, and leave the identity of any inclusion to examination.
-
-Source: Geology.com, Hobart M. King, PhD, GIA Graduate Gemologist
-https://geology.com/gemstones/aventurine/
-
-Photo: Bordercolliez / Wikimedia Commons · CC0</description><enclosure url="https://news.eximutc.com/assets/editorial/reviewed/405d64c3e6a5c6213975256e975b13955379ddfe420cd81cf239cafc9979e612.jpg" length="321955" type="image/jpeg" /><media:content url="https://news.eximutc.com/assets/editorial/reviewed/405d64c3e6a5c6213975256e975b13955379ddfe420cd81cf239cafc9979e612.jpg" type="image/jpeg" medium="image" width="2232" height="1520" fileSize="321955" /><media:credit>Bordercolliez / Wikimedia Commons · CC0</media:credit></item></channel></rss>
+<rss version="2.0"><channel><title>EXIMUTC reviewed industry news</title><link>https://news.eximutc.com/</link><description>Original EXIMUTC briefs with independently checked sources</description></channel></rss>
