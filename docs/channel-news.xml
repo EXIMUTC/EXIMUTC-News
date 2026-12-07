@@ -1,9 +1,2 @@
 <?xml version='1.0' encoding='utf-8'?>
-<rss xmlns:media="http://search.yahoo.com/mrss/" version="2.0"><channel><title>EXIMUTC reviewed industry news</title><link>https://news.eximutc.com/</link><description>Original EXIMUTC briefs with independently checked sources</description><item><title>Benitoite is a blue gem with a chemistry of its own</title><link>https://www.handbookofmineralogy.org/pdfs/benitoite.pdf</link><guid>https://www.handbookofmineralogy.org/pdfs/benitoite.pdf</guid><category>gemology</category><pubDate>Sun, 06 Dec 2026 19:30:00 -0500</pubDate><description>GEMOLOGY FACT: Benitoite is a barium–titanium silicate. Some benitoite specimens are sapphire blue. In a documented specimen from San Benito, California, blue-green benitoite occurs with white natrolite and yellow-brown joaquinite.
-
-EXIMUTC view: Treat a colour comparison as a description. A laboratory identification is needed when the identity of a blue gemstone matters.
-
-Source: Handbook of Mineralogy
-https://www.handbookofmineralogy.org/pdfs/benitoite.pdf
-
-Photo: Joaquinite, natrolite and benitoite from San Benito, California. Nessa Eull / GeoDIL no. 273 / Wikimedia Commons, CC0.</description><enclosure url="https://news.eximutc.com/assets/editorial/reviewed/d0f797867439a6cea1554d184b0bbafbcc9aa53fb44cc5dd58072fa028d2213c.jpg" length="768643" type="image/jpeg" /><media:content url="https://news.eximutc.com/assets/editorial/reviewed/d0f797867439a6cea1554d184b0bbafbcc9aa53fb44cc5dd58072fa028d2213c.jpg" type="image/jpeg" medium="image" width="2624" height="1408" fileSize="768643" /><media:credit>Joaquinite, natrolite and benitoite from San Benito, California. Nessa Eull / GeoDIL no. 273 / Wikimedia Commons, CC0.</media:credit></item></channel></rss>
+<rss version="2.0"><channel><title>EXIMUTC reviewed industry news</title><link>https://news.eximutc.com/</link><description>Original EXIMUTC briefs with independently checked sources</description></channel></rss>
